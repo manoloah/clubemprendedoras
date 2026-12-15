@@ -63,6 +63,14 @@
       "resumen": "Le cuentas a la IA de tu negocio y te deja 12 ideas para las próximas 4 semanas, con el texto de cada post en tu tono. Es la primera receta de una serie para tu Instagram. 5 pasos y los prompts listos para copiar.",
       "fecha": "2026-12-16",
       "url": "/recetas/planea-un-mes-de-contenido/"
+    },
+    {
+      "numero": 9,
+      "slug": "crea-tu-contenido-con-higgsfield",
+      "titulo": "Crea las imágenes y videos de tu mes platicando con Claude",
+      "resumen": "Conectas Higgsfield a Claude, le pasas tu plan del mes y te hace las imágenes y el reel de cada post con el estilo de tu marca. Es la segunda receta de la serie para tu Instagram. Con los prompts listos para copiar.",
+      "fecha": "2026-12-23",
+      "url": "/recetas/crea-tu-contenido-con-higgsfield/"
     }
   ]
 }
