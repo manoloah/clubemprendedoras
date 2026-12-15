@@ -71,6 +71,14 @@
       "resumen": "Conectas Higgsfield a Claude, le pasas tu plan del mes y te hace las imágenes y el reel de cada post con el estilo de tu marca. Es la segunda receta de la serie para tu Instagram. Con los prompts listos para copiar.",
       "fecha": "2026-12-23",
       "url": "/recetas/crea-tu-contenido-con-higgsfield/"
+    },
+    {
+      "numero": 10,
+      "slug": "claude-publica-en-tu-instagram",
+      "titulo": "Deja que Claude publique en tu Instagram, con tu visto bueno",
+      "resumen": "Conectas tu Instagram a Claude Code con la herramienta oficial de Instagram: Claude sube tus reels y carruseles desde tu carpeta y nada sale sin tu sí. Es la tercera receta de la serie para tu Instagram. Con los prompts listos para copiar.",
+      "fecha": "2026-12-30",
+      "url": "/recetas/claude-publica-en-tu-instagram/"
     }
   ]
 }
