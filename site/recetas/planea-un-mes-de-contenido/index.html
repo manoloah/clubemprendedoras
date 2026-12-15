@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Planea un mes de contenido en 20 minutos con IA · Recetas del Club</title>
+  <meta name="description" content="Le cuentas a la IA de tu negocio y te deja 12 ideas para las próximas 4 semanas, con el texto de cada post en tu tono. 5 pasos y los prompts listos para copiar.">
+  <meta name="theme-color" content="#F2C75C">
+  <link rel="canonical" href="https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/">
+  <link rel="icon" href="/assets/brand/asterisk.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Planea un mes de contenido en 20 minutos con IA">
+  <meta property="og:description" content="Un mes de publicaciones en una sola sentada, con la IA que ya usas. 5 pasos y los prompts listos para copiar.">
+  <meta property="og:url" content="https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/">
+  <meta property="og:image" content="https://www.clubdelasemprendedoras.com/assets/img/og-curso.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Signup gate, decided before paint: open if she came from the newsletter
+       or already signed up on this browser (see site/recetas/README.md). -->
+  <script>
+    (function () {
+      var ok = /[?&]utm_source=newsletter(&|$)/.test(location.search);
+      try {
+        if (ok) localStorage.setItem("club_receta_ok", "1");
+        else ok = localStorage.getItem("club_receta_ok") === "1";
+      } catch (e) {}
+      if (!ok) document.documentElement.classList.add("is-gated");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap">
+
+  <link rel="stylesheet" href="/assets/tokens.css?v=3">
+  <link rel="stylesheet" href="/assets/styles.css?v=16">
+  <script src="/assets/config.js?v=5"></script>
+  <script src="/assets/recetas.js?v=2" defer></script>
+  <script src="/assets/motion.js?v=12" defer></script>
+</head>
+<body class="receta-page">
+  <a class="skip-link" href="#ingredientes">Ir a la receta</a>
+
+  <header class="nav" data-nav>
+    <a class="nav__logo" href="/" aria-label="El Club de las Emprendedoras, inicio">
+      <img src="/assets/brand/logo-tomato.webp" width="104" height="65" alt="El Club de las Emprendedoras">
+    </a>
+    <div class="nav__actions">
+      <details class="menu" data-menu>
+        <summary class="menu__toggle"><span>Menú</span><span class="menu__icon" aria-hidden="true"></span></summary>
+        <nav class="menu__panel" aria-label="Secciones">
+          <a class="menu__item menu__item--feature" href="/cursos/"><span class="kicker kicker--tomato">Nuevo</span><strong>Cursos</strong><small>Crea tu app o crece con contenido, a tu ritmo</small></a>
+          <a class="menu__item menu__item--feature menu__item--lilac" href="/recetas/"><span class="kicker kicker--navy">Gratis</span><strong>Recetas de Emprendimiento e IA</strong><small>Pasos sencillos para ayudarte a emprender con IA</small></a>
+        </nav>
+      </details>
+      <a class="btn btn--sm" href="/#unirme">Unirme</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="receta-hero" aria-labelledby="receta-title">
+      <img class="recetas-decor recetas-decor--heart" src="/assets/img/lilac-heart.webp" width="72" height="69" alt="" aria-hidden="true">
+      <div class="receta-hero__inner">
+        <p class="kicker kicker--tomato tilt-l">Receta #8 · Gratis para el club</p>
+        <h1 id="receta-title" class="display">Planea un mes de contenido <span class="accent">en 20 minutos con IA</span></h1>
+        <p class="lead">Entre el negocio, la casa y todo lo demás, sentarte a pensar qué publicar cada semana se come horas. Con esta receta dejas listo un mes entero de ideas en una sola sentada, con la IA que ya usas.</p>
+        <div class="receta-meta">
+          <span class="sticker sticker--pink">5 pasos</span>
+          <span class="sticker sticker--olive">Con Claude o ChatGPT</span>
+          <span class="sticker sticker--lilac">20 minutos</span>
+        </div>
+        <p class="receta-by">
+          <img src="/assets/img/pame.webp" width="48" height="48" alt="">
+          <span>Por Pame · <a href="https://www.instagram.com/PameVls/" target="_blank" rel="noopener">@PameVls</a></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="ingredientes" aria-labelledby="ingredientes-title">
+      <div class="section__inner">
+        <div class="receta-intro">
+          <div class="ingredientes">
+            <p class="kicker kicker--navy">Antes de empezar</p>
+            <h2 id="ingredientes-title" class="h2">Lo que necesitas</h2>
+            <ul class="check-list">
+              <li><strong>Una IA de chat:</strong> <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> o <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a>. La versión gratis funciona.</li>
+              <li><strong>3 datos de tu negocio:</strong> qué vendes, a quién y qué te preguntan más tus clientas.</li>
+              <li><strong>20 minutos</strong>, de preferencia con tu café.</li>
+            </ul>
+          </div>
+          <div class="receta-why">
+            <h3 class="h3">Una serie de 4 recetas para tu Instagram</h3>
+            <p>Esta es la primera. Hoy planeas el mes. En las que siguen creas tus imágenes y videos con IA, dejas que Claude publique por ti y lees qué funcionó para planear el mes que sigue.</p>
+            <p class="note note--pink tilt-r">Guarda la tabla que te dé la IA: la vas a usar en la siguiente receta ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup gate: shown only while html.is-gated -->
+    <section class="section section--cream section--flush" aria-label="Receta paso a paso">
+      <div class="section__inner">
+        <div class="receta__locked" data-locked>
+          <ol class="pasos">
+            <li class="paso" id="paso-1">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">1</span><h2 class="h2">Cuéntale de tu negocio</h2></div>
+              <p>Abre un chat nuevo, pega esto y llena los espacios:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-negocio"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-negocio">Tengo un negocio de [qué vendes]. Mis clientas son
+[a quién le vendes]. Lo que más me preguntan es
+[la duda que más te repiten]. Quiero publicar 3 veces
+por semana en Instagram.</pre>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-2">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Pide los temas del mes</h2></div>
+              <p>En el mismo chat, pega esto:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-temas"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-temas">Dame 12 ideas de publicaciones para las próximas
+4 semanas: 4 que enseñen algo, 4 que muestren cómo
+trabajo y 4 que inviten a comprar. Ponlas en una tabla
+con la fecha sugerida.</pre>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-3">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Elige y ajusta</h2></div>
+              <p>Quédate con las que suenan a ti. Lo que no te convenza, pídele que lo cambie hasta que te guste la lista:</p>
+              <ul class="bubbles">
+                <li class="bubble">Cambia la 3 y la 7 por algo más personal</li>
+              </ul>
+            </li>
+
+            <li class="paso" id="paso-4">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">4</span><h2 class="h2">Saca los textos</h2></div>
+              <p>Ve idea por idea y pídele el texto de cada publicación:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-textos"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-textos">Escribe el texto de la publicación [1] en mi tono:
+cercano, corto y con una pregunta al final.</pre>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-5">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">5</span><h2 class="h2">Guárdalo donde lo veas</h2></div>
+              <p>Copia la tabla a tu calendario o a una hoja, y deja marcado el día de cada publicación.</p>
+              <p class="note note--butter tilt-l">¿Quieres que ese contenido te traiga clientas? Eso hacemos en el curso <a href="/cursos/contenido-organico-ia/">Crece tu negocio de 0 a millones con contenido orgánico + IA</a> ♡</p>
+            </li>
+          </ol>
+
+          <div class="receta-done">
+            <p class="kicker kicker--tomato tilt-l">Para cerrar</p>
+            <h2 class="h2">¿Qué tema te cuesta más publicar?</h2>
+            <p>Respóndenos el correo o escríbenos en <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a> y lo usamos en una próxima receta.</p>
+          </div>
+        </div>
+
+        <div class="gate" data-gate="receta-planea-un-mes-de-contenido">
+          <div class="waitlist">
+            <span class="sticker sticker--tomato" aria-hidden="true">Gratis</span>
+            <form class="waitlist__form" novalidate>
+              <h2 class="h3">Abre la receta completa</h2>
+              <p>Déjanos tu nombre y tu correo y es tuya. ¿Ya eres del club? Pon el correo de siempre y entras directo.</p>
+              <div class="field">
+                <label for="gate-name">Tu nombre</label>
+                <input id="gate-name" name="name" type="text" autocomplete="given-name" placeholder="¿Cómo te llamas?" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="gate-email">Tu correo</label>
+                <input id="gate-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" required maxlength="254">
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="gate-company">No llenes este campo</label>
+                <input id="gate-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--block" type="submit">
+                <span class="btn__label">Quiero la receta</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="caption">Te mandamos cada receta nueva y las noticias de IA que importan para emprender, cuando tengamos algo bueno. Te sales cuando quieras.</p>
+              <p class="waitlist__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <span class="sticker sticker--lilac cta__sticker" aria-hidden="true">Tú puedes</span>
+        <h2 id="cta-title" class="display display--inverse">Ya tienes el plan. Ahora, que venda.</h2>
+        <p class="lead lead--inverse">En Crece tu negocio de 0 a millones con contenido orgánico + IA aprendes a convertir tus publicaciones en clientas, en clases grabadas que ves a tu ritmo.</p>
+        <a class="btn" href="/cursos/contenido-organico-ia/"><span class="btn__label">Ver el curso</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/brand/logo-cream.webp" width="180" height="112" alt="El Club de las Emprendedoras" loading="lazy">
+    <p class="footer__by">Un proyecto de Pame y Manu · <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a></p>
+    <p class="caption"><a href="/cursos/">Cursos</a> · <a href="/recetas/">Recetas de Emprendimiento e IA</a> · © 2026 El Club de las Emprendedoras.</p>
+  </footer>
+</body>
+</html>

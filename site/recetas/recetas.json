@@ -55,6 +55,14 @@
       "resumen": "Le pides a Claude que lea tu app o tu página web con Brag y te entrega un video de 20 segundos con música y el texto para compartirlo. 3 pasos y el prompt listo para copiar.",
       "fecha": "2026-11-25",
       "url": "/recetas/video-de-lanzamiento-con-brag/"
+    },
+    {
+      "numero": 8,
+      "slug": "planea-un-mes-de-contenido",
+      "titulo": "Planea un mes de contenido en 20 minutos con IA",
+      "resumen": "Le cuentas a la IA de tu negocio y te deja 12 ideas para las próximas 4 semanas, con el texto de cada post en tu tono. Es la primera receta de una serie para tu Instagram. 5 pasos y los prompts listos para copiar.",
+      "fecha": "2026-12-16",
+      "url": "/recetas/planea-un-mes-de-contenido/"
     }
   ]
 }
