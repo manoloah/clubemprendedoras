@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arma tu CMO con IA y planea un mes de contenido · Recetas del Club</title>
+  <meta name="description" content="Instalas en Claude las skills de marketing más usadas de internet y tu CMO con IA te deja 12 ideas para 4 semanas, con el texto de cada post. 5 pasos y los prompts listos para copiar.">
+  <meta name="theme-color" content="#F2C75C">
+  <link rel="canonical" href="https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/">
+  <link rel="icon" href="/assets/brand/asterisk.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Arma tu CMO con IA y planea un mes de contenido">
+  <meta property="og:description" content="Tu directora de marketing con IA: conoce tu negocio, planea tu mes de Instagram y te escribe cada post. 5 pasos y los prompts listos para copiar.">
+  <meta property="og:url" content="https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/">
+  <meta property="og:image" content="https://www.clubdelasemprendedoras.com/assets/img/og-curso.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Signup gate, decided before paint: open if she came from the newsletter
+       or already signed up on this browser (see site/recetas/README.md). -->
+  <script>
+    (function () {
+      var ok = /[?&]utm_source=newsletter(&|$)/.test(location.search);
+      try {
+        if (ok) localStorage.setItem("club_receta_ok", "1");
+        else ok = localStorage.getItem("club_receta_ok") === "1";
+      } catch (e) {}
+      if (!ok) document.documentElement.classList.add("is-gated");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap">
+
+  <link rel="stylesheet" href="/assets/tokens.css?v=3">
+  <link rel="stylesheet" href="/assets/styles.css?v=16">
+  <script src="/assets/config.js?v=5"></script>
+  <script src="/assets/recetas.js?v=2" defer></script>
+  <script src="/assets/motion.js?v=12" defer></script>
+</head>
+<body class="receta-page">
+  <a class="skip-link" href="#ingredientes">Ir a la receta</a>
+
+  <header class="nav" data-nav>
+    <a class="nav__logo" href="/" aria-label="El Club de las Emprendedoras, inicio">
+      <img src="/assets/brand/logo-tomato.webp" width="104" height="65" alt="El Club de las Emprendedoras">
+    </a>
+    <div class="nav__actions">
+      <details class="menu" data-menu>
+        <summary class="menu__toggle"><span>Menú</span><span class="menu__icon" aria-hidden="true"></span></summary>
+        <nav class="menu__panel" aria-label="Secciones">
+          <a class="menu__item menu__item--feature" href="/cursos/"><span class="kicker kicker--tomato">Nuevo</span><strong>Cursos</strong><small>Crea tu app o crece con contenido, a tu ritmo</small></a>
+          <a class="menu__item menu__item--feature menu__item--lilac" href="/recetas/"><span class="kicker kicker--navy">Gratis</span><strong>Recetas de Emprendimiento e IA</strong><small>Pasos sencillos para ayudarte a emprender con IA</small></a>
+        </nav>
+      </details>
+      <a class="btn btn--sm" href="/#unirme">Unirme</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="receta-hero" aria-labelledby="receta-title">
+      <img class="recetas-decor recetas-decor--heart" src="/assets/img/lilac-heart.webp" width="72" height="69" alt="" aria-hidden="true">
+      <div class="receta-hero__inner">
+        <p class="kicker kicker--tomato tilt-l">Receta #8 · Gratis para el club</p>
+        <h1 id="receta-title" class="display">Arma tu CMO con IA <span class="accent">y planea un mes de contenido</span></h1>
+        <p class="lead">Una CMO es la directora de marketing de una empresa. Hoy armas la tuya en Claude con las skills de marketing que más usa la gente en internet: lee tu Instagram, tu Drive y tu Notion para aprender tu negocio, te deja 12 ideas para las próximas 4 semanas con el texto de cada post en tu tono, y se acuerda de todo para el mes que sigue.</p>
+        <div class="receta-meta">
+          <span class="sticker sticker--pink">5 pasos</span>
+          <span class="sticker sticker--olive">Con Claude</span>
+          <span class="sticker sticker--lilac">1 tarde</span>
+        </div>
+        <p class="receta-by">
+          <img src="/assets/img/pame.webp" width="48" height="48" alt="">
+          <span>Por Pame · <a href="https://www.instagram.com/PameVls/" target="_blank" rel="noopener">@PameVls</a></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="ingredientes" aria-labelledby="ingredientes-title">
+      <div class="section__inner">
+        <div class="receta-intro">
+          <div class="ingredientes">
+            <p class="kicker kicker--navy">Antes de empezar</p>
+            <h2 id="ingredientes-title" class="h2">Lo que necesitas</h2>
+            <ul class="check-list">
+              <li><strong>Claude Desktop</strong>, que bajas en <a href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a>, con la pestaña <strong>Code</strong>. Necesita un plan de pago.</li>
+              <li><strong>Las skills de marketing de Corey Haines</strong>, gratis y de código abierto: <a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener">github.com/<wbr>coreyhaines31/<wbr>marketingskills</a>. No las instalas tú, se las pides a Claude.</li>
+              <li><strong>Tu Instagram</strong> y 3 datos de tu negocio: qué vendes, a quién y qué te preguntan más tus clientas.</li>
+              <li><strong>Opcional:</strong> la info de tu negocio que ya tengas en Google Drive o en Notion. Tu CMO la lee sola.</li>
+              <li><strong>1 tarde</strong>, de preferencia con tu café.</li>
+            </ul>
+          </div>
+          <div class="receta-why">
+            <h3 class="h3">¿Qué es una skill y por qué estas?</h3>
+            <p>Una skill es un paquete de instrucciones que Claude sigue paso a paso, como el manual de una experta. Estas son 53 skills de marketing, de redes sociales a precios y lanzamientos, y es la colección de marketing con más estrellas en GitHub: más de 66,000 (las estrellas son como los guardados de GitHub). La que sigue tiene 31,000.</p>
+            <p>Es la primera de 4 recetas para tu Instagram. Hoy armas a tu CMO y planeas el mes; en las que siguen creas tus imágenes y videos con IA, dejas que Claude publique por ti y lees qué funcionó.</p>
+            <p class="note note--pink tilt-r">Guarda la tabla que te dé tu CMO: la vas a usar en la siguiente receta ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup gate: shown only while html.is-gated -->
+    <section class="section section--cream section--flush" aria-label="Receta paso a paso">
+      <div class="section__inner">
+        <div class="receta__locked" data-locked>
+          <ol class="pasos">
+            <li class="paso" id="paso-1">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">1</span><h2 class="h2">Dale una oficina a tu CMO</h2></div>
+              <p>Tu CMO vive en una carpeta de tu compu. Ahí guarda todo lo que aprende de tu negocio, así que cada vez que vuelvas ya te conoce.</p>
+              <ol>
+                <li>Crea una carpeta vacía, por ejemplo <code>Mi CMO</code>.</li>
+                <li>Abre Claude Desktop y entra a la pestaña <strong>Code</strong>: es el ícono <code>&lt;/&gt;</code> arriba a la izquierda, junto al de chat.</li>
+                <li>Elige la carpeta <code>Mi CMO</code> como lugar de trabajo y pega esto. Tú no instalas nada, Claude hace el resto:</li>
+              </ol>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-skills"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-skills">Quiero que seas mi CMO, mi directora de marketing. Instala en esta carpeta las skills de marketing de https://github.com/coreyhaines31/marketingskills siguiendo su README, para Claude Code (en .claude/skills).
+
+- Revisa si me falta algo para que funcionen e instálalo tú.
+- No soy técnica: explícame en palabras sencillas todo lo que me pidas aprobar.
+- Al final dime cuáles instalaste y cuáles me van a servir más para mi Instagram.</pre>
+              </div>
+              <p class="note note--butter tilt-l">Si Claude te pide cerrar y volver a abrir la app para que cargue las skills, hazlo y sigue con el paso 2.</p>
+            </li>
+
+            <li class="paso" id="paso-2">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Dale acceso a tu Instagram, tu Drive y tu Notion</h2></div>
+              <p>Así tu CMO investiga sola en lugar de preguntarte todo. Primero, un navegador para que vea tu Instagram como tú. Es <a href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener">Playwright</a>, gratis y de Microsoft, y funciona con Claude, con Codex de ChatGPT o con Cursor. Pega esto:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-navegador"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-navegador">Instálame el navegador de Playwright para que puedas abrir páginas web: https://github.com/microsoft/playwright-mcp, siguiendo su README para Claude Code. Revisa si me falta algo para que funcione e instálalo tú.
+
+Luego abre instagram.com en ese navegador y espérame: yo entro a mi cuenta. Nunca me pidas mi contraseña.</pre>
+              </div>
+              <p>Se abre una ventana: entra tú a tu Instagram ahí y dile "listo" a Claude. Esa ventana se acuerda de tu sesión para esta carpeta, así que lo haces una sola vez.</p>
+              <p>¿Ya tienes info de tu negocio en Google Drive o en Notion? Conéctalos y tu CMO la lee sola:</p>
+              <ol>
+                <li>En Claude Desktop, toca tus iniciales abajo a la izquierda y entra a <strong>Configuración</strong> (Settings), luego a <strong>Conectores</strong> (Connectors).</li>
+                <li>Agrega <strong>Google Drive</strong> o <strong>Notion</strong> y entra con tu cuenta. Si no lo ves en la lista, búscalo en el <a href="https://claude.ai/connectors" target="_blank" rel="noopener">directorio de conectores</a>.</li>
+                <li>Cierra y vuelve a abrir Claude Desktop: como entras a la pestaña Code con tu misma cuenta de Claude, tu CMO ya los ve.</li>
+              </ol>
+              <div class="receta-ojo">
+                <img src="/assets/brand/asterisk.svg" width="26" height="46" alt="">
+                <p><strong>Ojo:</strong> con Drive y Notion conectados, Claude puede buscar en todo lo que tienes ahí. En el paso 3 le dices qué carpeta o qué página leer, y nada más.</p>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-3">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Deja que arme el documento de tu negocio</h2></div>
+              <p>Con la skill <strong>product-marketing</strong>, tu CMO investiga y arma el documento de tu negocio: qué vendes, a quién, cómo hablas y qué te distingue. Todas las demás skills lo leen antes de hacer cualquier cosa, así no le vuelves a explicar nada. Cambia lo que está entre [corchetes] y borra las líneas que no apliquen:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-negocio"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-negocio">Usa la skill product-marketing para armar el documento de mi negocio. Antes de preguntarme nada, investiga tú:
+
+- Mi Instagram [@tu_cuenta]: ábrelo en el navegador y lee mi bio y mis últimos 12 posts, con su texto y cuáles tuvieron más comentarios y me gusta.
+- Mi página: [link de tu página].
+- Mi Google Drive: la carpeta [nombre de la carpeta de tu negocio].
+- Mi Notion: la página [nombre de la página de tu negocio].
+
+Tengo un negocio de [qué vendes]. Mis clientas son [a quién le vendes]. Lo que más me preguntan es [la duda que más te repiten]. Quiero publicar 3 veces por semana en Instagram.
+
+Arma el documento con lo que encuentres y luego hazme, una por una, solo las preguntas que falten.</pre>
+              </div>
+              <p class="note note--lilac tilt-r">¿Prefieres no darle tu Instagram? Borra esa línea y pégale la descripción de tu perfil y el texto de 3 posts que te hayan ido bien ♡</p>
+            </li>
+
+            <li class="paso" id="paso-4">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">4</span><h2 class="h2">Pídele tu plan del mes</h2></div>
+              <p>Ahora junta 2 skills: <strong>content-strategy</strong> decide qué temas te traen clientas y <strong>social</strong> escribe para Instagram. Pega esto:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-plan"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-plan">Usa las skills content-strategy y social. Dame 12 ideas de publicaciones para las próximas 4 semanas: 4 que enseñen algo, 4 que muestren cómo trabajo y 4 que inviten a comprar.
+
+- Ponlas en una tabla con fecha sugerida, tipo, formato (reel, carrusel o foto), idea y el texto de cada publicación en mi tono: cercano, corto y con una pregunta al final.
+- Guarda la tabla en esta carpeta como plan-del-mes.csv, para que la abra en Google Sheets o Excel.</pre>
+              </div>
+              <p>Esa mezcla es la que hace que tu cuenta no sea puro "cómprame":</p>
+              <div class="frases">
+                <div class="frase">
+                  <p class="kicker kicker--navy">4 que enseñan</p>
+                  <p class="frase__what">Resuelves una duda</p>
+                  <p class="frase__eg">La pregunta que más te hacen, contestada en un post.</p>
+                </div>
+                <div class="frase">
+                  <p class="kicker kicker--navy">4 que muestran</p>
+                  <p class="frase__what">Cómo trabajas tú</p>
+                  <p class="frase__eg">Tu proceso, tu espacio, lo que pasa detrás.</p>
+                </div>
+                <div class="frase">
+                  <p class="kicker kicker--tomato">4 que invitan</p>
+                  <p class="frase__what">A comprarte</p>
+                  <p class="frase__eg">Tu producto o servicio, y cómo pedírtelo.</p>
+                </div>
+              </div>
+              <p>Lo que no te convenza, pídele que lo cambie como se lo dirías a tu socia:</p>
+              <ul class="bubbles">
+                <li class="bubble">Cambia la 3 y la 7 por algo más personal</li>
+                <li class="bubble">Esta suena muy formal, hazla más como yo hablo</li>
+                <li class="bubble">En la semana 2 tengo promo, acomoda ahí las que invitan a comprar</li>
+              </ul>
+            </li>
+
+            <li class="paso" id="paso-5">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">5</span><h2 class="h2">Ponle una junta cada lunes</h2></div>
+              <p>Una CMO no planea una vez y desaparece. Con la skill <strong>marketing-loops</strong> le dejas una tarea fija para cada semana:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-junta"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-junta">Usa la skill marketing-loops y arma mi junta semanal de contenido: cada lunes revisa qué me toca publicar esa semana en plan-del-mes.csv, ajusta lo que haga falta y déjame los textos listos para que yo los apruebe. Nada se publica sin mi visto bueno.
+
+Si se puede, déjala programada en mi compu. Si no, guárdala como un prompt corto que yo pego cada lunes.</pre>
+              </div>
+              <p class="note note--pink tilt-l">¿Quieres que ese contenido te traiga clientas? Eso hacemos en el curso <a href="/cursos/contenido-organico-ia/">Crece tu negocio de 0 a millones con contenido orgánico + IA</a> ♡</p>
+            </li>
+          </ol>
+
+          <div class="receta-done">
+            <p class="kicker kicker--tomato tilt-l">¿Lo hiciste?</p>
+            <h2 class="h2">¿Qué tema te cuesta más publicar?</h2>
+            <p>Etiquétanos en <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a> cuando subas tu primer post del plan, o respóndenos el correo con ese tema y lo usamos en una próxima receta.</p>
+          </div>
+        </div>
+
+        <div class="gate" data-gate="receta-planea-un-mes-de-contenido">
+          <div class="waitlist">
+            <span class="sticker sticker--tomato" aria-hidden="true">Gratis</span>
+            <form class="waitlist__form" novalidate>
+              <h2 class="h3">Abre la receta completa</h2>
+              <p>Déjanos tu nombre y tu correo y es tuya. ¿Ya eres del club? Pon el correo de siempre y entras directo.</p>
+              <div class="field">
+                <label for="gate-name">Tu nombre</label>
+                <input id="gate-name" name="name" type="text" autocomplete="given-name" placeholder="¿Cómo te llamas?" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="gate-email">Tu correo</label>
+                <input id="gate-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" required maxlength="254">
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="gate-company">No llenes este campo</label>
+                <input id="gate-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--block" type="submit">
+                <span class="btn__label">Quiero la receta</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="caption">Te mandamos cada receta nueva y las noticias de IA que importan para emprender, cuando tengamos algo bueno. Te sales cuando quieras.</p>
+              <p class="waitlist__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <span class="sticker sticker--lilac cta__sticker" aria-hidden="true">Tú puedes</span>
+        <h2 id="cta-title" class="display display--inverse">Ya tienes a tu CMO. Ahora, que venda.</h2>
+        <p class="lead lead--inverse">En Crece tu negocio de 0 a millones con contenido orgánico + IA aprendes a convertir tus publicaciones en clientas, en clases grabadas que ves a tu ritmo.</p>
+        <a class="btn" href="/cursos/contenido-organico-ia/"><span class="btn__label">Ver el curso</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/brand/logo-cream.webp" width="180" height="112" alt="El Club de las Emprendedoras" loading="lazy">
+    <p class="footer__by">Un proyecto de Pame y Manu · <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a></p>
+    <p class="caption"><a href="/cursos/">Cursos</a> · <a href="/recetas/">Recetas de Emprendimiento e IA</a> · © 2026 El Club de las Emprendedoras.</p>
+  </footer>
+</body>
+</html>
