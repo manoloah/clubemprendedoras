@@ -417,7 +417,8 @@
     "cutoff": [
       "2026-10-14 18:44:36.065383+00",
       "95b53973-24f0-4303-aefc-16964f9b9c79"
-    ]
+    ],
+    "segment_freed": true
   },
   {
     "issue": "2026-11-18.md",
@@ -432,6 +433,37 @@
     "cutoff": [
       "2026-11-18 21:03:47.927334+00",
       "8459d193-d5a9-4c4b-980b-96d3dec73028"
+    ],
+    "segment_freed": true
+  },
+  {
+    "issue": "2026-12-16.md",
+    "broadcast_id": "311c6e45-370f-415e-859f-f5e1f2557432",
+    "scheduled_at": "2026-12-16T15:30:00-06:00",
+    "recipients": 45,
+    "news_date": "2026-12-14",
+    "receta_url": "https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/",
+    "part": 1,
+    "parts_total": 3,
+    "segment_id": "d6617a19-a17c-4250-a286-735ec947e958",
+    "cutoff": [
+      "2026-10-10 18:06:47.16863+00",
+      "2246e0f1-6c72-4a86-b174-f5bde768c307"
+    ]
+  },
+  {
+    "issue": "2026-12-16.md",
+    "broadcast_id": "55c4e188-e03f-4e66-a6db-c43eadb5c4d0",
+    "scheduled_at": "2026-12-17T15:30:00-06:00",
+    "recipients": 45,
+    "news_date": "2026-12-14",
+    "receta_url": "https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/",
+    "part": 2,
+    "parts_total": 3,
+    "segment_id": "62c58e91-4205-4a66-bcd6-df9207c9331f",
+    "cutoff": [
+      "2026-10-10 23:49:53.852886+00",
+      "c0ea51a3-37bd-4032-82b8-2978b031ae36"
     ]
   }
 ]
