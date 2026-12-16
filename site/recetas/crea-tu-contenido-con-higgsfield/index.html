@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Crea las imágenes y videos de tu mes platicando con Claude · Recetas del Club</title>
+  <meta name="description" content="Conectas Higgsfield a Claude, le pasas tu plan del mes y te hace las imágenes y el reel de cada post con el estilo de tu marca. 5 pasos y los prompts listos para copiar.">
+  <meta name="theme-color" content="#F2C75C">
+  <link rel="canonical" href="https://www.clubdelasemprendedoras.com/recetas/crea-tu-contenido-con-higgsfield/">
+  <link rel="icon" href="/assets/brand/asterisk.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Crea las imágenes y videos de tu mes platicando con Claude">
+  <meta property="og:description" content="Higgsfield + Claude: tus imágenes y reels del mes, con el estilo de tu marca. 5 pasos y los prompts listos para copiar.">
+  <meta property="og:url" content="https://www.clubdelasemprendedoras.com/recetas/crea-tu-contenido-con-higgsfield/">
+  <meta property="og:image" content="https://www.clubdelasemprendedoras.com/assets/img/og-curso.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Signup gate, decided before paint: open if she came from the newsletter
+       or already signed up on this browser (see site/recetas/README.md). -->
+  <script>
+    (function () {
+      var ok = /[?&]utm_source=newsletter(&|$)/.test(location.search);
+      try {
+        if (ok) localStorage.setItem("club_receta_ok", "1");
+        else ok = localStorage.getItem("club_receta_ok") === "1";
+      } catch (e) {}
+      if (!ok) document.documentElement.classList.add("is-gated");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap">
+
+  <link rel="stylesheet" href="/assets/tokens.css?v=3">
+  <link rel="stylesheet" href="/assets/styles.css?v=16">
+  <script src="/assets/config.js?v=5"></script>
+  <script src="/assets/recetas.js?v=2" defer></script>
+  <script src="/assets/motion.js?v=12" defer></script>
+</head>
+<body class="receta-page">
+  <a class="skip-link" href="#ingredientes">Ir a la receta</a>
+
+  <header class="nav" data-nav>
+    <a class="nav__logo" href="/" aria-label="El Club de las Emprendedoras, inicio">
+      <img src="/assets/brand/logo-tomato.webp" width="104" height="65" alt="El Club de las Emprendedoras">
+    </a>
+    <div class="nav__actions">
+      <details class="menu" data-menu>
+        <summary class="menu__toggle"><span>Menú</span><span class="menu__icon" aria-hidden="true"></span></summary>
+        <nav class="menu__panel" aria-label="Secciones">
+          <a class="menu__item menu__item--feature" href="/cursos/"><span class="kicker kicker--tomato">Nuevo</span><strong>Cursos</strong><small>Crea tu app o crece con contenido, a tu ritmo</small></a>
+          <a class="menu__item menu__item--feature menu__item--lilac" href="/recetas/"><span class="kicker kicker--navy">Gratis</span><strong>Recetas de Emprendimiento e IA</strong><small>Pasos sencillos para ayudarte a emprender con IA</small></a>
+        </nav>
+      </details>
+      <a class="btn btn--sm" href="/#unirme">Unirme</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="receta-hero" aria-labelledby="receta-title">
+      <img class="recetas-decor recetas-decor--heart" src="/assets/img/lilac-heart.webp" width="72" height="69" alt="" aria-hidden="true">
+      <div class="receta-hero__inner">
+        <p class="kicker kicker--tomato tilt-l">Receta #9 · Gratis para el club</p>
+        <h1 id="receta-title" class="display">Crea las imágenes y videos de tu mes <span class="accent">platicando con Claude</span></h1>
+        <p class="lead">Conectas Higgsfield a Claude y le pasas el plan que hiciste en la receta #8. Claude escribe las instrucciones, Higgsfield hace tus imágenes y las vuelve un reel, y tú escoges con cuáles te quedas.</p>
+        <div class="receta-meta">
+          <span class="sticker sticker--pink">5 pasos</span>
+          <span class="sticker sticker--olive">Claude + Higgsfield</span>
+          <span class="sticker sticker--lilac">1 tarde</span>
+        </div>
+        <p class="receta-by">
+          <img src="/assets/img/manu.webp" width="48" height="48" alt="">
+          <span>Por Manuel Angel · <a href="https://www.instagram.com/thebreathmanu/" target="_blank" rel="noopener">@TheBreathManu</a></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="ingredientes" aria-labelledby="ingredientes-title">
+      <div class="section__inner">
+        <div class="receta-intro">
+          <div class="ingredientes">
+            <p class="kicker kicker--navy">Antes de empezar</p>
+            <h2 id="ingredientes-title" class="h2">Lo que necesitas</h2>
+            <ul class="check-list">
+              <li><strong>Claude</strong>, en <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> o en Claude Desktop.</li>
+              <li><strong>Higgsfield</strong> (<a href="https://higgsfield.ai" target="_blank" rel="noopener">higgsfield.ai</a>) con un plan de pago. Cada imagen o video que te haga desde Claude gasta créditos, en cualquier plan.</li>
+              <li><strong>Tu tabla del mes.</strong> ¿Todavía no la tienes? Hazla con la <a href="/recetas/planea-un-mes-de-contenido/">receta #8</a>.</li>
+              <li><strong>2 a 4 fotos de referencia</strong> de tu producto, tu logo o tu personaje, para que todo se vea de tu marca.</li>
+              <li><strong>Una tarde</strong> para probar y escoger.</li>
+            </ul>
+          </div>
+          <div class="receta-why">
+            <h3 class="h3">¿Qué es Higgsfield?</h3>
+            <p>Un estudio de imagen y video con IA que junta muchos modelos en un solo lugar. Al conectarlo a Claude se lo pides en español: Claude escoge el modelo, escribe las instrucciones y te enseña el resultado ahí mismo.</p>
+            <p class="note note--pink tilt-r">Así hace Manu los posts de su app La Guadalupana: a él cada imagen le costó unos 2 créditos, como $0.10 dólares ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup gate: shown only while html.is-gated -->
+    <section class="section section--cream section--flush" aria-label="Receta paso a paso">
+      <div class="section__inner">
+        <div class="receta__locked" data-locked>
+          <ol class="pasos">
+            <li class="paso" id="paso-1">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">1</span><h2 class="h2">Conecta Higgsfield a Claude</h2></div>
+              <p>Se hace una sola vez y no necesitas ninguna clave:</p>
+              <ol>
+                <li>En Claude, abre tu perfil y entra a <strong>Configuración → Conectores</strong>.</li>
+                <li>Escoge <strong>Agregar conector personalizado</strong> y pega esta dirección: <code>https://mcp.higgsfield.ai/mcp</code></li>
+                <li>Dale a <strong>Conectar</strong>, entra con tu cuenta de Higgsfield y autoriza.</li>
+              </ol>
+              <p>Para saber si quedó, abre un chat nuevo y pregúntale:</p>
+              <ul class="bubbles">
+                <li class="bubble">¿Cuántos créditos de Higgsfield me quedan?</li>
+              </ul>
+              <p class="note note--butter tilt-l">Si te contesta sin ir a Higgsfield, revisa tus conectores y conéctalo otra vez.</p>
+            </li>
+
+            <li class="paso" id="paso-2">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Pásale tu plan y tus fotos</h2></div>
+              <p>Abre un chat nuevo, adjunta tu tabla del mes y tus fotos de referencia, y pega este prompt:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-imagenes"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-imagenes">Usa Higgsfield para crear las imágenes de mis
+publicaciones. Te dejo mi tabla del mes y [2 a 4]
+fotos de referencia de [mi producto / mi logo /
+mi personaje].
+
+- Empieza por las publicaciones [1, 2 y 3] de la tabla.
+- Formato vertical 4:5 para Instagram, con el estilo
+  de mis fotos de referencia.
+- Sin texto ni letras en la imagen: deja libre el
+  tercio de arriba para el título.
+- Antes de generar, dime cuántos créditos va a
+  costar y espera mi sí.
+- Enséñame cada imagen y dime qué le arreglarías.
+
+Yo no sé de diseño: decide tú el resto y pregúntame
+solo lo que de verdad necesites.</pre>
+              </div>
+              <div class="receta-ojo">
+                <img src="/assets/brand/asterisk.svg" width="26" height="46" alt="">
+                <p><strong>Ojo con las letras:</strong> la IA escribe el español con errores y con la letra que quiere. Por eso le pides la imagen sin texto y el título se lo pones tú en Canva o con el texto de Instagram, con la letra de tu marca.</p>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-3">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Revisa cada imagen y pide arreglos</h2></div>
+              <p>Antes de quedarte con una, revisa que:</p>
+              <ul class="check-list">
+                <li><strong>Se parece a tus referencias:</strong> tu producto, tus colores, tu personaje.</li>
+                <li><strong>No hay letras raras</strong> escondidas en ningún lado.</li>
+                <li><strong>Las manos se ven bien</strong>, que es donde más se equivoca.</li>
+                <li><strong>El espacio de arriba está libre</strong> para tu título.</li>
+              </ul>
+              <p>Si algo falla, pide un arreglo a la vez, de una imagen a la vez:</p>
+              <ul class="bubbles">
+                <li class="bubble">Rehaz solo la 2: que el producto se vea más de cerca</li>
+              </ul>
+            </li>
+
+            <li class="paso" id="paso-4">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">4</span><h2 class="h2">Vuelve tus imágenes un reel</h2></div>
+              <p>Un reel llega a gente que todavía no te sigue; las fotos llegan sobre todo a quien ya te sigue. Así que aprovecha las mismas imágenes:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-reel"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-reel">Con Higgsfield, convierte las imágenes de la
+publicación [1] en un video vertical 9:16 de
+[15] segundos, con movimiento suave de una imagen
+a otra y sin texto. Deja aire a los lados, porque
+Instagram recorta las orillas de los reels en
+algunos celulares. Dime el costo antes de hacerlo.</pre>
+              </div>
+              <p class="note note--lilac tilt-r">La música ponla tú en Instagram, con una canción de moda. ¿Quieres editarlo más? Platícalo con CapCut como en la <a href="/recetas/edita-videos-con-capcut-y-codex/">receta #5</a>.</p>
+            </li>
+
+            <li class="paso" id="paso-5">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">5</span><h2 class="h2">Escribe los textos y guarda cada post en su carpeta</h2></div>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-textos"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-textos">Para cada publicación escribe el texto en mi tono:
+corto, cercano y con una pregunta al final. Agrega
+5 hashtags y una descripción de cada imagen para
+quien no puede verla (el texto alternativo).</pre>
+              </div>
+              <p>Descarga tus imágenes y reels de tu biblioteca de Higgsfield y guarda cada post en su propia carpeta, con la fecha en el nombre: <code>2026-12-30 Post 1</code>, con la imagen o el video y su texto adentro.</p>
+              <p class="note note--butter tilt-l">Esas carpetas son las que Claude va a publicar por ti en la siguiente receta ♡</p>
+            </li>
+          </ol>
+
+          <div class="receta-done">
+            <p class="kicker kicker--tomato tilt-l">¿Lo hiciste?</p>
+            <h2 class="h2">Enséñanos tu primer post hecho con Higgsfield.</h2>
+            <p>Etiquétanos en <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a> o respóndenos el correo. Los mejores los compartimos.</p>
+          </div>
+        </div>
+
+        <div class="gate" data-gate="receta-crea-tu-contenido-con-higgsfield">
+          <div class="waitlist">
+            <span class="sticker sticker--tomato" aria-hidden="true">Gratis</span>
+            <form class="waitlist__form" novalidate>
+              <h2 class="h3">Abre la receta completa</h2>
+              <p>Déjanos tu nombre y tu correo y es tuya. ¿Ya eres del club? Pon el correo de siempre y entras directo.</p>
+              <div class="field">
+                <label for="gate-name">Tu nombre</label>
+                <input id="gate-name" name="name" type="text" autocomplete="given-name" placeholder="¿Cómo te llamas?" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="gate-email">Tu correo</label>
+                <input id="gate-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" required maxlength="254">
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="gate-company">No llenes este campo</label>
+                <input id="gate-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--block" type="submit">
+                <span class="btn__label">Quiero la receta</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="caption">Te mandamos cada receta nueva y las noticias de IA que importan para emprender, cuando tengamos algo bueno. Te sales cuando quieras.</p>
+              <p class="waitlist__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <span class="sticker sticker--lilac cta__sticker" aria-hidden="true">Tú puedes</span>
+        <h2 id="cta-title" class="display display--inverse">Tus posts ya se ven increíbles. Que también vendan.</h2>
+        <p class="lead lead--inverse">En Crece tu negocio de 0 a millones con contenido orgánico + IA aprendes qué publicar para que tu contenido te traiga clientas, en clases grabadas que ves a tu ritmo.</p>
+        <a class="btn" href="/cursos/contenido-organico-ia/"><span class="btn__label">Ver el curso</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/brand/logo-cream.webp" width="180" height="112" alt="El Club de las Emprendedoras" loading="lazy">
+    <p class="footer__by">Un proyecto de Pame y Manu · <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a></p>
+    <p class="caption"><a href="/cursos/">Cursos</a> · <a href="/recetas/">Recetas de Emprendimiento e IA</a> · © 2026 El Club de las Emprendedoras.</p>
+  </footer>
+</body>
+</html>
