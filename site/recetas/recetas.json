@@ -63,6 +63,22 @@
       "resumen": "Instalas en Claude las skills de marketing más usadas de internet, le cuentas de tu negocio y tu CMO con IA te deja 12 ideas para 4 semanas, con el texto de cada post. Es la primera receta de una serie para tu Instagram. 5 pasos y los prompts listos para copiar.",
       "fecha": "2026-12-16",
       "url": "/recetas/planea-un-mes-de-contenido/"
+    },
+    {
+      "numero": 9,
+      "slug": "crea-tu-contenido-con-higgsfield",
+      "titulo": "Crea las imágenes y videos de tu mes platicando con Claude",
+      "resumen": "Conectas Higgsfield a Claude, le pasas tu plan del mes y te hace las imágenes y el reel de cada post con el estilo de tu marca. Es la segunda receta de la serie para tu Instagram. Con los prompts listos para copiar.",
+      "fecha": "2026-12-23",
+      "url": "/recetas/crea-tu-contenido-con-higgsfield/"
+    },
+    {
+      "numero": 10,
+      "slug": "claude-publica-en-tu-instagram",
+      "titulo": "Deja que Claude publique en tu Instagram, con tu visto bueno",
+      "resumen": "Conectas tu Instagram a Claude Code con la herramienta oficial de Instagram: Claude sube tus reels y carruseles desde tu carpeta y nada sale sin tu sí. Es la tercera receta de la serie para tu Instagram. Con los prompts listos para copiar.",
+      "fecha": "2026-12-30",
+      "url": "/recetas/claude-publica-en-tu-instagram/"
     }
   ]
 }
