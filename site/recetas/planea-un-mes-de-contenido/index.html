@@ -65,7 +65,7 @@
       <div class="receta-hero__inner">
         <p class="kicker kicker--tomato tilt-l">Receta #8 · Gratis para el club</p>
         <h1 id="receta-title" class="display">Arma tu CMO con IA <span class="accent">y planea un mes de contenido</span></h1>
-        <p class="lead">Una CMO es la directora de marketing de una empresa. Hoy armas la tuya en Claude con las skills de marketing que más usa la gente en internet: aprende tu negocio, te deja 12 ideas para las próximas 4 semanas con el texto de cada post en tu tono, y se acuerda de todo para el mes que sigue.</p>
+        <p class="lead">Una CMO es la directora de marketing de una empresa. Hoy armas la tuya en Claude con las skills de marketing que más usa la gente en internet: lee tu Instagram, tu Drive y tu Notion para aprender tu negocio, te deja 12 ideas para las próximas 4 semanas con el texto de cada post en tu tono, y se acuerda de todo para el mes que sigue.</p>
         <div class="receta-meta">
           <span class="sticker sticker--pink">5 pasos</span>
           <span class="sticker sticker--olive">Con Claude</span>
@@ -87,7 +87,8 @@
             <ul class="check-list">
               <li><strong>Claude Desktop</strong>, que bajas en <a href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a>, con la pestaña <strong>Code</strong>. Necesita un plan de pago.</li>
               <li><strong>Las skills de marketing de Corey Haines</strong>, gratis y de código abierto: <a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener">github.com/<wbr>coreyhaines31/<wbr>marketingskills</a>. No las instalas tú, se las pides a Claude.</li>
-              <li><strong>El link de tu página o de tu Instagram</strong> y 3 datos de tu negocio: qué vendes, a quién y qué te preguntan más tus clientas.</li>
+              <li><strong>Tu Instagram</strong> y 3 datos de tu negocio: qué vendes, a quién y qué te preguntan más tus clientas.</li>
+              <li><strong>Opcional:</strong> la info de tu negocio que ya tengas en Google Drive o en Notion. Tu CMO la lee sola.</li>
               <li><strong>1 tarde</strong>, de preferencia con tu café.</li>
             </ul>
           </div>
@@ -112,13 +113,8 @@
               <ol>
                 <li>Crea una carpeta vacía, por ejemplo <code>Mi CMO</code>.</li>
                 <li>Abre Claude Desktop y entra a la pestaña <strong>Code</strong>: es el ícono <code>&lt;/&gt;</code> arriba a la izquierda, junto al de chat.</li>
-                <li>Elige la carpeta <code>Mi CMO</code> como lugar de trabajo.</li>
+                <li>Elige la carpeta <code>Mi CMO</code> como lugar de trabajo y pega esto. Tú no instalas nada, Claude hace el resto:</li>
               </ol>
-            </li>
-
-            <li class="paso" id="paso-2">
-              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Instálale las skills de marketing</h2></div>
-              <p>Tú no instalas nada. Pega esto y Claude hace el resto:</p>
               <div class="prompt">
                 <div class="prompt__bar">
                   <span>Tu prompt</span>
@@ -130,25 +126,54 @@
 - No soy técnica: explícame en palabras sencillas todo lo que me pidas aprobar.
 - Al final dime cuáles instalaste y cuáles me van a servir más para mi Instagram.</pre>
               </div>
-              <p class="note note--butter tilt-l">Si Claude te pide cerrar y volver a abrir la app para que cargue las skills, hazlo y sigue con el paso 3.</p>
+              <p class="note note--butter tilt-l">Si Claude te pide cerrar y volver a abrir la app para que cargue las skills, hazlo y sigue con el paso 2.</p>
+            </li>
+
+            <li class="paso" id="paso-2">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Dale acceso a tu Instagram, tu Drive y tu Notion</h2></div>
+              <p>Así tu CMO investiga sola en lugar de preguntarte todo. Primero, un navegador para que vea tu Instagram como tú. Es <a href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener">Playwright</a>, gratis y de Microsoft, y funciona con Claude, con Codex de ChatGPT o con Cursor. Pega esto:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-navegador"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-navegador">Instálame el navegador de Playwright para que puedas abrir páginas web: https://github.com/microsoft/playwright-mcp, siguiendo su README para Claude Code. Revisa si me falta algo para que funcione e instálalo tú.
+
+Luego abre instagram.com en ese navegador y espérame: yo entro a mi cuenta. Nunca me pidas mi contraseña.</pre>
+              </div>
+              <p>Se abre una ventana: entra tú a tu Instagram ahí y dile "listo" a Claude. Esa ventana se acuerda de tu sesión para esta carpeta, así que lo haces una sola vez.</p>
+              <p>¿Ya tienes info de tu negocio en Google Drive o en Notion? Conéctalos y tu CMO la lee sola:</p>
+              <ol>
+                <li>En Claude Desktop, toca tus iniciales abajo a la izquierda y entra a <strong>Configuración</strong> (Settings), luego a <strong>Conectores</strong> (Connectors).</li>
+                <li>Agrega <strong>Google Drive</strong> o <strong>Notion</strong> y entra con tu cuenta. Si no lo ves en la lista, búscalo en el <a href="https://claude.ai/connectors" target="_blank" rel="noopener">directorio de conectores</a>.</li>
+                <li>Cierra y vuelve a abrir Claude Desktop: como entras a la pestaña Code con tu misma cuenta de Claude, tu CMO ya los ve.</li>
+              </ol>
+              <div class="receta-ojo">
+                <img src="/assets/brand/asterisk.svg" width="26" height="46" alt="">
+                <p><strong>Ojo:</strong> con Drive y Notion conectados, Claude puede buscar en todo lo que tienes ahí. En el paso 3 le dices qué carpeta o qué página leer, y nada más.</p>
+              </div>
             </li>
 
             <li class="paso" id="paso-3">
-              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Cuéntale de tu negocio</h2></div>
-              <p>Con la skill <strong>product-marketing</strong>, tu CMO arma el documento de tu negocio: qué vendes, a quién, cómo hablas y qué te distingue. Todas las demás skills lo leen antes de hacer cualquier cosa, así no le vuelves a explicar nada. Cambia lo que está entre [corchetes]:</p>
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Deja que arme el documento de tu negocio</h2></div>
+              <p>Con la skill <strong>product-marketing</strong>, tu CMO investiga y arma el documento de tu negocio: qué vendes, a quién, cómo hablas y qué te distingue. Todas las demás skills lo leen antes de hacer cualquier cosa, así no le vuelves a explicar nada. Cambia lo que está entre [corchetes] y borra las líneas que no apliquen:</p>
               <div class="prompt">
                 <div class="prompt__bar">
                   <span>Tu prompt</span>
                   <button class="btn btn--sm" type="button" data-copy="prompt-negocio"><span class="btn__label">Copiar</span></button>
                 </div>
-<pre id="prompt-negocio">Usa la skill product-marketing para armar el documento de mi negocio. Lee [el link de tu página o de tu Instagram] y hazme las preguntas que falten, una por una.
+<pre id="prompt-negocio">Usa la skill product-marketing para armar el documento de mi negocio. Antes de preguntarme nada, investiga tú:
 
-Tengo un negocio de [qué vendes]. Mis clientas son [a quién le vendes]. Lo que más me preguntan es [la duda que más te repiten]. Quiero publicar 3 veces por semana en Instagram.</pre>
+- Mi Instagram [@tu_cuenta]: ábrelo en el navegador y lee mi bio y mis últimos 12 posts, con su texto y cuáles tuvieron más comentarios y me gusta.
+- Mi página: [link de tu página].
+- Mi Google Drive: la carpeta [nombre de la carpeta de tu negocio].
+- Mi Notion: la página [nombre de la página de tu negocio].
+
+Tengo un negocio de [qué vendes]. Mis clientas son [a quién le vendes]. Lo que más me preguntan es [la duda que más te repiten]. Quiero publicar 3 veces por semana en Instagram.
+
+Arma el documento con lo que encuentres y luego hazme, una por una, solo las preguntas que falten.</pre>
               </div>
-              <div class="receta-ojo">
-                <img src="/assets/brand/asterisk.svg" width="26" height="46" alt="">
-                <p><strong>Ojo:</strong> Claude no siempre puede abrir Instagram. Si no puede, pégale la descripción de tu perfil y el texto de 3 posts que te hayan ido bien.</p>
-              </div>
+              <p class="note note--lilac tilt-r">¿Prefieres no darle tu Instagram? Borra esa línea y pégale la descripción de tu perfil y el texto de 3 posts que te hayan ido bien ♡</p>
             </li>
 
             <li class="paso" id="paso-4">
@@ -202,7 +227,7 @@ Tengo un negocio de [qué vendes]. Mis clientas son [a quién le vendes]. Lo que
 
 Si se puede, déjala programada en mi compu. Si no, guárdala como un prompt corto que yo pego cada lunes.</pre>
               </div>
-              <p class="note note--lilac tilt-r">¿Quieres que ese contenido te traiga clientas? Eso hacemos en el curso <a href="/cursos/contenido-organico-ia/">Crece tu negocio de 0 a millones con contenido orgánico + IA</a> ♡</p>
+              <p class="note note--pink tilt-l">¿Quieres que ese contenido te traiga clientas? Eso hacemos en el curso <a href="/cursos/contenido-organico-ia/">Crece tu negocio de 0 a millones con contenido orgánico + IA</a> ♡</p>
             </li>
           </ol>
 
