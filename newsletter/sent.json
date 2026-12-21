@@ -449,7 +449,8 @@
     "cutoff": [
       "2026-10-10 18:06:47.16863+00",
       "2246e0f1-6c72-4a86-b174-f5bde768c307"
-    ]
+    ],
+    "segment_freed": true
   },
   {
     "issue": "2026-12-16.md",
@@ -464,6 +465,21 @@
     "cutoff": [
       "2026-10-10 23:49:53.852886+00",
       "c0ea51a3-37bd-4032-82b8-2978b031ae36"
+    ]
+  },
+  {
+    "issue": "2026-12-16.md",
+    "broadcast_id": "1bb8e7a4-024b-406c-9816-1f2e38bba1ec",
+    "scheduled_at": "2026-12-18T15:30:00-06:00",
+    "recipients": 45,
+    "news_date": "2026-12-14",
+    "receta_url": "https://www.clubdelasemprendedoras.com/recetas/planea-un-mes-de-contenido/",
+    "part": 3,
+    "parts_total": 3,
+    "segment_id": "f54b54a3-159a-4321-aece-ddd6821e706c",
+    "cutoff": [
+      "2026-12-13 21:03:49.117382+00",
+      "329cbaef-507e-4bcb-8f83-fb023b21ad8f"
     ]
   }
 ]
