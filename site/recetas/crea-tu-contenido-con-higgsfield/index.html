@@ -86,7 +86,7 @@
             <h2 id="ingredientes-title" class="h2">Lo que necesitas</h2>
             <ul class="check-list">
               <li><strong>Claude</strong>, en <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> o en Claude Desktop.</li>
-              <li><strong>Higgsfield</strong> (<a href="https://higgsfield.ai" target="_blank" rel="noopener">higgsfield.ai</a>) con un plan de pago. Cada imagen o video que te haga desde Claude gasta créditos, en cualquier plan.</li>
+              <li><strong>Higgsfield</strong> (<a href="https://higgsfield.ai" target="_blank" rel="noopener">higgsfield.ai</a>) con un plan de pago. Cada imagen o video que te haga desde Claude gasta créditos, en cualquier plan. Abajo te explicamos cómo funciona la suscripción antes de que pagues.</li>
               <li><strong>Tu tabla del mes.</strong> ¿Todavía no la tienes? Hazla con la <a href="/recetas/planea-un-mes-de-contenido/">receta #8</a>.</li>
               <li><strong>2 a 4 fotos de referencia</strong> de tu producto, tu logo o tu personaje, para que todo se vea de tu marca.</li>
               <li><strong>Una tarde</strong> para probar y escoger.</li>
@@ -94,8 +94,24 @@
           </div>
           <div class="receta-why">
             <h3 class="h3">¿Qué es Higgsfield?</h3>
-            <p>Un estudio de imagen y video con IA que junta muchos modelos en un solo lugar. Al conectarlo a Claude se lo pides en español: Claude escoge el modelo, escribe las instrucciones y te enseña el resultado ahí mismo.</p>
-            <p class="note note--pink tilt-r">Así hace Manu los posts de su app La Guadalupana: a él cada imagen le costó unos 2 créditos, como $0.10 dólares ♡</p>
+            <p>Un estudio de imagen y video con IA que junta muchos modelos en un solo lugar. Al conectarlo a Claude se lo pides en español: Claude escribe las instrucciones, usa el modelo que le indiques (en el paso 2 te decimos cuál para qué) y te enseña el resultado ahí mismo.</p>
+            <p class="note note--pink tilt-r">Así crea Musa, la app de Pame, sus posts animados: conectan Higgsfield a Claude y le piden las imágenes y los videos platicando ♡</p>
+          </div>
+        </div>
+
+        <div class="receta-intro">
+          <div class="receta-why" id="suscripcion">
+            <h3 class="h3">Cómo funciona la suscripción de Higgsfield</h3>
+            <p>Sabemos que no es barata, así que léelo antes de pagar. Precios en dólares, vistos en <a href="https://higgsfield.ai/pricing" target="_blank" rel="noopener">higgsfield.ai/pricing</a> el 21 de diciembre de 2026; cambian seguido y suele haber ofertas, así que revísalos ahí.</p>
+            <ul class="check-list">
+              <li><strong>Pagas por créditos.</strong> Cada plan trae una cantidad de créditos al mes, y cada imagen o video gasta unos cuantos. Cuántos depende del modelo, de la duración y de la resolución. Por eso en el prompt le pedimos a Claude que te diga el costo antes de generar.</li>
+              <li><strong>Plan gratis:</strong> sin créditos mensuales, solo algunos modelos y una generación a la vez. Sirve para curiosear, no para armar tu mes.</li>
+              <li><strong>Starter:</strong> $19 al mes con 270 créditos. <strong>Plus:</strong> $59 al mes con 1,200 créditos (el primer mes salía a $47). Hay planes más grandes, y pagando todo el año sale más barato por mes: Plus queda en $30 al mes, cobrados juntos ($360).</li>
+              <li><strong>Los créditos no se acumulan.</strong> Lo que no uses se pierde cuando termina tu mes. Si te quedas corta, puedes comprar paquetes de créditos sin cambiar de plan.</li>
+              <li><strong>Se renueva solo.</strong> Cancelas cuando quieras en la configuración de tu cuenta y tu plan sigue activo hasta que termine el periodo que ya pagaste.</li>
+              <li><strong>Lo "ilimitado" no cuenta aquí.</strong> Las generaciones ilimitadas o gratis de algunos modelos solo funcionan en la página de Higgsfield, no desde Claude. Todo lo que pidas por Claude gasta créditos.</li>
+            </ul>
+            <p class="note note--butter tilt-l">Nuestro consejo: prueba un mes con un plan chico, haz todos los posts del mes en una sola tarde y cancela antes de que se renueve si no lo vas a seguir usando.</p>
           </div>
         </div>
       </div>
@@ -123,7 +139,16 @@
 
             <li class="paso" id="paso-2">
               <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Pásale tu plan y tus fotos</h2></div>
-              <p>Abre un chat nuevo, adjunta tu tabla del mes y tus fotos de referencia, y pega este prompt:</p>
+              <p>Higgsfield tiene muchos modelos y cada uno sirve para algo distinto. Esto es lo que te recomendamos usar y para qué:</p>
+              <ul class="check-list">
+                <li><strong>Imágenes de tus posts</strong> (producto, ilustraciones, escenas con tus fotos de referencia): <strong>Nano Banana 3</strong> (de Google) o <strong>GPT Image 2.6</strong> (de OpenAI). Los dos aceptan tus fotos de referencia y están entre los mejores del ranking.</li>
+                <li><strong>Una persona realista</strong> (una influencer o un retrato) creada desde cero: <strong>Soul 2.0</strong>.</li>
+                <li><strong>Logos, íconos o gráficos de marca:</strong> <strong>Recraft V4.1</strong>.</li>
+                <li><strong>Un GIF animado:</strong> <strong>GPT Image 2.6</strong>.</li>
+                <li><strong>Reels y videos</strong> (paso 4): <strong>Seedance 2.6</strong>, con tus imágenes como referencia.</li>
+              </ul>
+              <p>Los modelos nuevos salen cada semana. Para ver cuáles están arriba hoy, mira el <a href="https://artificialanalysis.ai/image/models" target="_blank" rel="noopener">ranking de modelos de imagen de Artificial Analysis</a>. Cuando uno de los primeros esté en Higgsfield, pídele a Claude que lo use.</p>
+              <p>Ahora abre un chat nuevo, adjunta tu tabla del mes y tus fotos de referencia, y pega este prompt:</p>
               <div class="prompt">
                 <div class="prompt__bar">
                   <span>Tu prompt</span>
@@ -135,6 +160,7 @@ fotos de referencia de [mi producto / mi logo /
 mi personaje].
 
 - Empieza por las publicaciones [1, 2 y 3] de la tabla.
+- Usa el modelo [Nano Banana 3 / GPT Image 2.6].
 - Formato vertical 4:5 para Instagram, con el estilo
   de mis fotos de referencia.
 - Sin texto ni letras en la imagen: deja libre el
@@ -175,12 +201,13 @@ solo lo que de verdad necesites.</pre>
                   <span>Tu prompt</span>
                   <button class="btn btn--sm" type="button" data-copy="prompt-reel"><span class="btn__label">Copiar</span></button>
                 </div>
-<pre id="prompt-reel">Con Higgsfield, convierte las imágenes de la
-publicación [1] en un video vertical 9:16 de
-[15] segundos, con movimiento suave de una imagen
-a otra y sin texto. Deja aire a los lados, porque
-Instagram recorta las orillas de los reels en
-algunos celulares. Dime el costo antes de hacerlo.</pre>
+<pre id="prompt-reel">Con Higgsfield y el modelo Seedance 2.6,
+convierte las imágenes de la publicación [1] en
+un video vertical 9:16 de [15] segundos, con
+movimiento suave de una imagen a otra y sin texto.
+Deja aire a los lados, porque Instagram recorta
+las orillas de los reels en algunos celulares.
+Dime el costo antes de hacerlo.</pre>
               </div>
               <p class="note note--lilac tilt-r">La música ponla tú en Instagram, con una canción de moda. ¿Quieres editarlo más? Platícalo con CapCut como en la <a href="/recetas/edita-videos-con-capcut-y-codex/">receta #5</a>.</p>
             </li>
