@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deja que Claude publique en tu Instagram, con tu visto bueno · Recetas del Club</title>
+  <meta name="description" content="Conectas tu Instagram a Claude Code con la herramienta oficial de Instagram. Claude sube tus reels y carruseles y nada sale sin tu sí. 5 pasos y los prompts listos para copiar.">
+  <meta name="theme-color" content="#F2C75C">
+  <link rel="canonical" href="https://www.clubdelasemprendedoras.com/recetas/claude-publica-en-tu-instagram/">
+  <link rel="icon" href="/assets/brand/asterisk.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Deja que Claude publique en tu Instagram, con tu visto bueno">
+  <meta property="og:description" content="Claude Code publica tus reels y carruseles con la herramienta oficial de Instagram, y nada sale sin tu sí. 5 pasos y los prompts listos para copiar.">
+  <meta property="og:url" content="https://www.clubdelasemprendedoras.com/recetas/claude-publica-en-tu-instagram/">
+  <meta property="og:image" content="https://www.clubdelasemprendedoras.com/assets/img/og-curso.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Signup gate, decided before paint: open if she came from the newsletter
+       or already signed up on this browser (see site/recetas/README.md). -->
+  <script>
+    (function () {
+      var ok = /[?&]utm_source=newsletter(&|$)/.test(location.search);
+      try {
+        if (ok) localStorage.setItem("club_receta_ok", "1");
+        else ok = localStorage.getItem("club_receta_ok") === "1";
+      } catch (e) {}
+      if (!ok) document.documentElement.classList.add("is-gated");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap">
+
+  <link rel="stylesheet" href="/assets/tokens.css?v=3">
+  <link rel="stylesheet" href="/assets/styles.css?v=16">
+  <script src="/assets/config.js?v=5"></script>
+  <script src="/assets/recetas.js?v=2" defer></script>
+  <script src="/assets/motion.js?v=12" defer></script>
+</head>
+<body class="receta-page">
+  <a class="skip-link" href="#ingredientes">Ir a la receta</a>
+
+  <header class="nav" data-nav>
+    <a class="nav__logo" href="/" aria-label="El Club de las Emprendedoras, inicio">
+      <img src="/assets/brand/logo-tomato.webp" width="104" height="65" alt="El Club de las Emprendedoras">
+    </a>
+    <div class="nav__actions">
+      <details class="menu" data-menu>
+        <summary class="menu__toggle"><span>Menú</span><span class="menu__icon" aria-hidden="true"></span></summary>
+        <nav class="menu__panel" aria-label="Secciones">
+          <a class="menu__item menu__item--feature" href="/cursos/"><span class="kicker kicker--tomato">Nuevo</span><strong>Cursos</strong><small>Crea tu app o crece con contenido, a tu ritmo</small></a>
+          <a class="menu__item menu__item--feature menu__item--lilac" href="/recetas/"><span class="kicker kicker--navy">Gratis</span><strong>Recetas de Emprendimiento e IA</strong><small>Pasos sencillos para ayudarte a emprender con IA</small></a>
+        </nav>
+      </details>
+      <a class="btn btn--sm" href="/#unirme">Unirme</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="receta-hero" aria-labelledby="receta-title">
+      <img class="recetas-decor recetas-decor--heart" src="/assets/img/lilac-heart.webp" width="72" height="69" alt="" aria-hidden="true">
+      <div class="receta-hero__inner">
+        <p class="kicker kicker--tomato tilt-l">Receta #10 · Gratis para el club</p>
+        <h1 id="receta-title" class="display">Deja que Claude publique en tu Instagram, <span class="accent">con tu visto bueno</span></h1>
+        <p class="lead">Conectas tu Instagram a Claude Code con la herramienta oficial de Instagram. Claude sube tus reels y carruseles desde tu carpeta, revisa que estén bien y te pregunta antes de publicar. Nada sale sin tu sí.</p>
+        <div class="receta-meta">
+          <span class="sticker sticker--pink">5 pasos</span>
+          <span class="sticker sticker--olive">Con Claude Code</span>
+          <span class="sticker sticker--lilac">1 tarde</span>
+        </div>
+        <p class="receta-by">
+          <img src="/assets/img/manu.webp" width="48" height="48" alt="">
+          <span>Por Manuel Angel · <a href="https://www.instagram.com/thebreathmanu/" target="_blank" rel="noopener">@TheBreathManu</a></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="ingredientes" aria-labelledby="ingredientes-title">
+      <div class="section__inner">
+        <div class="receta-intro">
+          <div class="ingredientes">
+            <p class="kicker kicker--navy">Antes de empezar</p>
+            <h2 id="ingredientes-title" class="h2">Lo que necesitas</h2>
+            <ul class="check-list">
+              <li><strong>Claude Desktop</strong>, que bajas en <a href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a>, con la pestaña <strong>Code</strong>. Necesita un plan de pago.</li>
+              <li><strong>Tu Instagram como cuenta profesional</strong> (de empresa o de creadora). Se cambia gratis desde la configuración de Instagram.</li>
+              <li><strong>Una cuenta de Meta para desarrolladores y un portafolio comercial de Meta</strong>, los dos gratis. No te preocupes: Claude te guía pantalla por pantalla.</li>
+              <li><strong>Tus posts listos</strong>, cada uno en su carpeta, como te quedaron en la <a href="/recetas/crea-tu-contenido-con-higgsfield/">receta #9</a>.</li>
+              <li><strong>Una tarde</strong> para dejarlo listo. Después, publicar es pedirlo en una línea.</li>
+            </ul>
+          </div>
+          <div class="receta-why">
+            <h3 class="h3">¿Por qué la herramienta oficial de Instagram?</h3>
+            <p>Instagram tiene una puerta oficial para que un programa publique por ti (se llama API). Es gratis, no le das tu contraseña a ninguna app y no pagas otra suscripción. Claude Code escribe el programa y tú solo das los permisos.</p>
+            <p>Es la receta más técnica de la serie. Si solo quieres programar tus posts, Meta Business Suite lo hace gratis y sin nada de esto. Esta receta es para que Claude haga todo, desde tu carpeta hasta tu sí.</p>
+            <p class="note note--pink tilt-r">Así lo armó Manu para la cuenta de su app La Guadalupana: sin anuncios y sin apps de terceros ♡</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup gate: shown only while html.is-gated -->
+    <section class="section section--cream section--flush" aria-label="Receta paso a paso">
+      <div class="section__inner">
+        <div class="receta__locked" data-locked>
+          <ol class="pasos">
+            <li class="paso" id="paso-1">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">1</span><h2 class="h2">Abre Claude Code en una carpeta nueva</h2></div>
+              <ol>
+                <li>Crea una carpeta en tu compu, por ejemplo <code>Mi Instagram</code>.</li>
+                <li>Abre Claude Desktop y entra a la pestaña <strong>Code</strong>: es el ícono <code>&lt;/&gt;</code> arriba a la izquierda, junto al de chat.</li>
+                <li>Elige esa carpeta como lugar de trabajo.</li>
+              </ol>
+              <figure class="shot"><img src="/assets/img/receta-rea-pestana-code.webp" width="514" height="334" alt="La app de Claude con la pestaña Code, el ícono &lt;/&gt; arriba a la izquierda junto al ícono de chat." loading="lazy"><figcaption>La pestaña Code es el ícono &lt;/&gt;, junto al chat.</figcaption></figure>
+            </li>
+
+            <li class="paso" id="paso-2">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">2</span><h2 class="h2">Pídele que te guíe con Meta</h2></div>
+              <p>Esta es la parte más larga, y la haces una sola vez. Copia, cambia lo que está entre [corchetes] y pégalo:</p>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-meta"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-meta">Quiero que puedas publicar en mi Instagram
+[@tu_cuenta] con la API oficial de Instagram
+(Instagram API with Instagram Login). Yo no sé de
+programación. Guíame paso a paso, una pantalla a la
+vez, para:
+
+1. Revisar que mi cuenta sea profesional.
+2. Crear mi portafolio comercial de Meta y mi app de
+   Meta para Instagram.
+3. Sacar un token (la llave que deja publicar a tu
+   programa) solo con estos permisos:
+   instagram_basic, instagram_content_publish,
+   instagram_manage_comments e
+   instagram_manage_insights. Si se puede, uno que
+   no caduque, con un usuario del sistema de mi
+   portafolio.
+
+Espera a que te diga "listo" antes de seguir.
+Nunca me pidas que te pegue el token en el chat.</pre>
+              </div>
+              <div class="receta-ojo">
+                <img src="/assets/brand/asterisk.svg" width="26" height="46" alt="">
+                <p><strong>Ojo:</strong> el token es la llave de tu Instagram. No lo pegues en el chat, no lo mandes por WhatsApp y no lo subas a ningún lado. En el paso 3 lo guardas en un archivo que solo tú abres.</p>
+              </div>
+            </li>
+
+            <li class="paso" id="paso-3">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">3</span><h2 class="h2">Guarda tu token donde nadie lo vea</h2></div>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-token"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-token">Créame un archivo vacío para guardar mi token de
+Instagram, en una carpeta oculta de mi usuario y que
+solo yo pueda leer, y ábremelo en el editor de texto
+de mi compu. Yo pego el token, guardo y cierro.
+Tú nunca lo leas, lo muestres ni lo copies.</pre>
+              </div>
+              <p>Cuando se abra el archivo, pega tu token, guarda y ciérralo. Luego dile "listo" a Claude.</p>
+            </li>
+
+            <li class="paso" id="paso-4">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">4</span><h2 class="h2">Pídele que arme tu publicador</h2></div>
+              <div class="prompt">
+                <div class="prompt__bar">
+                  <span>Tu prompt</span>
+                  <button class="btn btn--sm" type="button" data-copy="prompt-publicador"><span class="btn__label">Copiar</span></button>
+                </div>
+<pre id="prompt-publicador">Ahora escribe un programa pequeño que publique en
+mi Instagram con la API oficial, leyendo el token de
+ese archivo. Que pueda ver mi cuenta, publicar un
+reel, un carrusel o una imagen, y ver comentarios y
+estadísticas.
+
+Reglas:
+- Por defecto es un ensayo: no publica nada si no le
+  digo que es en serio.
+- Antes de publicar, que Instagram revise el archivo
+  sin publicarlo.
+- Los videos se suben desde mi compu. Las imágenes
+  van en JPEG con un link público (por ejemplo, de
+  Google Drive compartido con "cualquiera con el
+  link").
+- Que solo pueda publicar en [@tu_cuenta].
+
+Guarda en tus instrucciones de esta carpeta
+(CLAUDE.md) que nunca leas ni muestres el token y que
+nunca publiques sin mi sí al texto y al archivo
+exactos. Pruébalo con mi cuenta sin publicar nada y
+dime si funcionó.</pre>
+              </div>
+              <p class="note note--butter tilt-l">Un link de Drive con "cualquiera con el link" deja ver esa imagen a quien tenga el link, aunque todavía no la publiques. Los videos no lo necesitan.</p>
+            </li>
+
+            <li class="paso" id="paso-5">
+              <div class="paso__head"><span class="paso__num" aria-hidden="true">5</span><h2 class="h2">Publica con tu sí</h2></div>
+              <p>Desde ahora, publicar es pedirlo. Claude te enseña el texto y el archivo, deja que Instagram los revise y espera tu respuesta:</p>
+              <ul class="bubbles">
+                <li class="bubble">Publica el reel de la carpeta 2026-12-30 Post 1 con su texto. Enséñamelo primero.</li>
+                <li class="bubble">Sí, publícalo y dame el link cuando ya esté.</li>
+              </ul>
+              <p class="note note--lilac tilt-r">¿Quieres ponerle una canción de moda? Ese día súbelo tú desde la app de Instagram con su música, y deja que Claude prepare lo demás.</p>
+            </li>
+          </ol>
+
+          <div class="receta-done">
+            <p class="kicker kicker--tomato tilt-l">¿Lo hiciste?</p>
+            <h2 class="h2">Cuéntanos cuál fue el primer post que publicó Claude por ti.</h2>
+            <p>Etiquétanos en <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a> o respóndenos el correo. En la siguiente receta, Claude lee tus números y te dice qué repetir.</p>
+          </div>
+        </div>
+
+        <div class="gate" data-gate="receta-claude-publica-en-tu-instagram">
+          <div class="waitlist">
+            <span class="sticker sticker--tomato" aria-hidden="true">Gratis</span>
+            <form class="waitlist__form" novalidate>
+              <h2 class="h3">Abre la receta completa</h2>
+              <p>Déjanos tu nombre y tu correo y es tuya. ¿Ya eres del club? Pon el correo de siempre y entras directo.</p>
+              <div class="field">
+                <label for="gate-name">Tu nombre</label>
+                <input id="gate-name" name="name" type="text" autocomplete="given-name" placeholder="¿Cómo te llamas?" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="gate-email">Tu correo</label>
+                <input id="gate-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" required maxlength="254">
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="gate-company">No llenes este campo</label>
+                <input id="gate-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--block" type="submit">
+                <span class="btn__label">Quiero la receta</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="caption">Te mandamos cada receta nueva y las noticias de IA que importan para emprender, cuando tengamos algo bueno. Te sales cuando quieras.</p>
+              <p class="waitlist__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <span class="sticker sticker--lilac cta__sticker" aria-hidden="true">Tú puedes</span>
+        <h2 id="cta-title" class="display display--inverse">Claude ya programa por ti. ¿Y si sigue tu app?</h2>
+        <p class="lead lead--inverse">En Crea tu app con IA (sin saber programar) usas Claude Code para convertir tu idea en una app, en clases grabadas que ves a tu ritmo.</p>
+        <a class="btn" href="/cursos/crea-tu-app-con-ia/"><span class="btn__label">Ver el curso</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/brand/logo-cream.webp" width="180" height="112" alt="El Club de las Emprendedoras" loading="lazy">
+    <p class="footer__by">Un proyecto de Pame y Manu · <a href="https://www.instagram.com/emprendeconpm/" target="_blank" rel="noopener">@emprendeconpm</a></p>
+    <p class="caption"><a href="/cursos/">Cursos</a> · <a href="/recetas/">Recetas de Emprendimiento e IA</a> · © 2026 El Club de las Emprendedoras.</p>
+  </footer>
+</body>
+</html>
